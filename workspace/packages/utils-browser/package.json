@@ -28,7 +28,7 @@
   "dependencies": {
     "@starkware-webapps/enums": "workspace:*",
     "@starkware-webapps/utils": "workspace:*",
-    "ua-parser-js": "^1.0.35"
+    "ua-parser-js": "^1.0.42"
   },
   "devDependencies": {
     "@starkware-webapps/tsconfig": "workspace:*",
